@@ -1,0 +1,347 @@
+<?xml version="1.0"?><job job_id="0120250910115223" ScannedPages="8" cptb="2025-09-10 11:52:23" cpt_type="4" pri="1" bndl_name="0043" ubndl_name="0043" ARC="0" cpte="2025-09-10 11:52:31" bndl_mark="31600" bndl_mark_diff="8600" suspected_fields="6" ocrb="2025-11-23 09:53:28" ocre="2025-11-23 09:58:33" jcn1="0043" jct1="1" jcc1="50" fsa_bno="0043" mdatao="-1">
+  <rjobpage>
+    <rfield field_name="job_id" ocr_content="012025091011522301" typist_content="012025091011522301" state="validated" scrptt="1"></rfield>
+    <rfield field_name="expiration_tstamp" state="validated"></rfield>
+    <rfield field_name="source" typist_content="004" state="not_validated"></rfield>
+    <rfield field_name="established_type" typist_content="0000000000" state="not_validated"></rfield>
+    <rfield field_name="established_type_conf" state="not_validated"></rfield>
+    <rfield field_name="total_pages" state="not_validated"></rfield>
+    <rfield field_name="folder_priority" typist_content="03" state="not_validated"></rfield>
+    <rfield field_name="doc_group_id" typist_content="0000000000000000000000000000000000000017" state="not_validated"></rfield>
+    <rfield field_name="doc_id" typist_content="0000000000000000000000000000000000000017" state="not_validated"></rfield>
+    <rfield field_name="task_id" typist_content="00002" state="not_validated"></rfield>
+    <rfield field_name="creation_tstamp" typist_content="250910114236" state="not_validated"></rfield>
+    <rfield field_name="capture_tstamp" state="not_validated"></rfield>
+    <rfield field_name="ocr_tstatmp" state="not_validated"></rfield>
+    <rfield field_name="match_tstamp" state="not_validated"></rfield>
+    <rfield field_name="verify_tstamp" state="not_validated"></rfield>
+    <rfield field_name="sla" typist_content="99999" state="not_validated"></rfield>
+    <rfield field_name="priority" typist_content="0001" state="not_validated"></rfield>
+    <rfield field_name="duplication" state="not_validated"></rfield>
+    <rfield field_name="last_decoded_page" state="not_validated"></rfield>
+    <rfield field_name="01_Date" state="not_validated"></rfield>
+    <rfield field_name="department_no" typist_content="1" state="not_validated"></rfield>
+    <rfield field_name="defined" typist_content="0" state="not_validated"></rfield>
+    <rfield field_name="expired" typist_content="0" state="not_validated"></rfield>
+    <rfield field_name="recognized_doc_type" state="not_validated"></rfield>
+    <rfield field_name="duplication_created" typist_content="0" state="not_validated"></rfield>
+    <rfield field_name="recognized_doc_type_ocr" typist_content="0043" state="not_validated"></rfield>
+    <rfield field_name="recognized_doc_type_verify" typist_content="0043" state="validated" ocr_content="0043"></rfield>
+    <rfield field_name="exception_job" state="validated"></rfield>
+    <rfield field_name="user_station" typist_content="regular" state="not_validated"></rfield>
+    <rfield field_name="GoshNo" state="not_validated"></rfield>
+    <rfield field_name="HelkaNo" state="not_validated"></rfield>
+    <rfield field_name="ShtarNo" state="not_validated"></rfield>
+    <rfield field_name="TikNo" state="not_validated"></rfield>
+    <rfield field_name="SubHelkaNo" state="not_validated"></rfield>
+    <rfield field_name="SimuchinNo" state="not_validated"></rfield>
+    <rfield field_name="potentially_invalid" typist_content="0" state="validated" ocr_content="0"></rfield>
+    <rfield field_name="barcode_exist" typist_content="1" state="validated" ocr_content="1" scrptt="1"></rfield>
+    <rfield field_name="max_fields_for_verify" ocr_content="0" typist_content="0" state="validated"></rfield>
+    <rfield field_name="page_with_max_fields_for_verify" ocr_content="1" typist_content="1" state="validated"></rfield>
+  </rjobpage>
+  <rpage form_name="0043" setup_page_no="1" template_name="Any0043" state="recognized" ftwt_cand="0" org_tmpl="Default" orig_file_name="D:\poalim_import\03-Low\004-ShortTerm\17\Ãƒâ€”Ã¯Â¿Â½Ãƒâ€”Ã¢â€žÂ¢Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã‚Â¨Ãƒâ€”Ã¢â€žÂ¢Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¯Â¿Â½ Ãƒâ€”Ã‚Â¢Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã‚Â§Ãƒâ€”Ã¢â‚¬ï¿½.pdf" orig_page_number="1" confclass="0" imgh="3508" imgw="2480" fsaofrm="_Default" fsaorgpn="1" fsaotmpln="Default" fsaorgst="recognized">
+    <rfield field_name="NoDepartmentByName" ocr_content="1" typist_content="1" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByName" ocr_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" typist_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByNameAfterOCR" ocr_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" typist_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByNameVerify" ocr_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" typist_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByMakatVerify" ocr_content="0043" typist_content="0043" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByMakatAfterOCR" ocr_content="0043" typist_content="0043" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypePerMesmach" ocr_content="0043" typist_content="0043" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="ID" ocr_content="302781455" org_ocr="302781455" typist_content="302781455" state="validated" scrptt="1" array_index="1" left="1023" top="1742" right="1216" bottom="1774" fa_fv="-1"></rfield>
+    <rfield field_name="ID" ocr_content="332576420" org_ocr="332576420" typist_content="332576420" state="validated" scrptt="1" array_index="2" left="1023" top="1794" right="1218" bottom="1825" fa_fv="-1"></rfield>
+    <rfield field_name="ID_01" ocr_content="302781455" org_ocr="302781455" typist_content="302781455" state="validated" scrptt="1" left="1023" top="1742" right="1216" bottom="1774" fa_fv="-1"></rfield>
+    <rfield field_name="ID_02" ocr_content="332576420" org_ocr="332576420" typist_content="332576420" state="validated" scrptt="1" left="1023" top="1794" right="1218" bottom="1825" fa_fv="-1"></rfield>
+    <rfield field_name="Date" ocr_content="20250326" typist_content="20250326" state="validated" scrptt="1" left="278" top="1350" right="504" bottom="1391" fa_fv="-1"></rfield>
+    <rfield field_name="TitelGoshNo" ocr_content="Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡ Ãƒâ€”Ã¢â‚¬â„¢Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã‚Â©:" typist_content="Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡ Ãƒâ€”Ã¢â‚¬â„¢Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã‚Â©:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelTypeOfID1" ocr_content="Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬â„¢ Ãƒâ€”Ã‚ÂªÃƒâ€”Ã‚Â¢Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬Å“Ãƒâ€”Ã¢â‚¬ï¿½:" typist_content="Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬â„¢ Ãƒâ€”Ã‚ÂªÃƒâ€”Ã‚Â¢Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬Å“Ãƒâ€”Ã¢â‚¬ï¿½:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelID1" ocr_content="Ãƒâ€”Ã‚Âª&#34;Ãƒâ€”Ã¢â‚¬â€œ:" typist_content="Ãƒâ€”Ã‚Âª&#34;Ãƒâ€”Ã¢â‚¬â€œ:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelMevutach2" ocr_content="Ãƒâ€”Ã…Â¾Ãƒâ€”Ã¢â‚¬ËœÃƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã‹Å“Ãƒâ€”Ã¢â‚¬â€� 2:" typist_content="Ãƒâ€”Ã…Â¾Ãƒâ€”Ã¢â‚¬ËœÃƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã‹Å“Ãƒâ€”Ã¢â‚¬â€� 2:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelID2" ocr_content="Ãƒâ€”Ã‚Âª&#34;Ãƒâ€”Ã¢â‚¬â€œ:" typist_content="Ãƒâ€”Ã‚Âª&#34;Ãƒâ€”Ã¢â‚¬â€œ:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TypeOfIDDoc_02" ocr_content="Ãƒâ€”Ã‚Âª&#34;Ãƒâ€”Ã¢â‚¬â€œ" typist_content="Ãƒâ€”Ã‚Âª&#34;Ãƒâ€”Ã¢â‚¬â€œ" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelSize" ocr_content="Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã¢â‚¬â€�:" typist_content="Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã¢â‚¬â€�:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelDocTypeByName" ocr_content="Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¯Â¿Â½ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…Â¡:" typist_content="Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¯Â¿Â½ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…Â¡:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelCodeStreet" ocr_content="Ãƒâ€”Ã‚Â¨Ãƒâ€”Ã¢â‚¬â€�Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬Ëœ:" typist_content="Ãƒâ€”Ã‚Â¨Ãƒâ€”Ã¢â‚¬â€�Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬Ëœ:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelFullName2" ocr_content="Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¯Â¿Â½ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…â€œÃƒâ€”Ã¯Â¿Â½:" typist_content="Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¯Â¿Â½ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…â€œÃƒâ€”Ã¯Â¿Â½:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelDate" ocr_content="Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½Ãƒâ€”Ã‚Â¨Ãƒâ€”Ã¢â€žÂ¢Ãƒâ€”Ã…Â¡:" typist_content="Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½Ãƒâ€”Ã‚Â¨Ãƒâ€”Ã¢â€žÂ¢Ãƒâ€”Ã…Â¡:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelLottNo" ocr_content="Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡ Ãƒâ€”Ã¢â‚¬â€�Ãƒâ€”Ã…â€œÃƒâ€”Ã‚Â§Ãƒâ€”Ã¢â‚¬ï¿½:" typist_content="Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡ Ãƒâ€”Ã¢â‚¬â€�Ãƒâ€”Ã…â€œÃƒâ€”Ã‚Â§Ãƒâ€”Ã¢â‚¬ï¿½:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelFullName1" ocr_content="Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¯Â¿Â½ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…â€œÃƒâ€”Ã¯Â¿Â½:" typist_content="Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¯Â¿Â½ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…â€œÃƒâ€”Ã¯Â¿Â½:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelNumOfPolisa" ocr_content="Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã‚Â¤Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã‚Â¤Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã…â€œÃƒâ€”Ã¢â€žÂ¢Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬ï¿½:" typist_content="Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã‚Â¤Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã‚Â¤Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã…â€œÃƒâ€”Ã¢â€žÂ¢Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬ï¿½:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelGroupDetailsTashlum" ocr_content="Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã¢â‚¬ï¿½Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã¢â€žÂ¢Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â€žÂ¢Ãƒâ€”Ã¢â€žÂ¢Ãƒâ€”Ã¯Â¿Â½ Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‚Â Ãƒâ€”Ã‚Â¨Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬Â¢:" typist_content="Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã¢â‚¬ï¿½Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã¢â€žÂ¢Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â€žÂ¢Ãƒâ€”Ã¢â€žÂ¢Ãƒâ€”Ã¯Â¿Â½ Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‚Â Ãƒâ€”Ã‚Â¨Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬Â¢:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelZIP" ocr_content="Ãƒâ€”Ã…Â¾Ãƒâ€”Ã¢â€žÂ¢Ãƒâ€”Ã‚Â§Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬Å“:" typist_content="Ãƒâ€”Ã…Â¾Ãƒâ€”Ã¢â€žÂ¢Ãƒâ€”Ã‚Â§Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬Å“:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelGroupMevutach" ocr_content="Ãƒâ€”Ã‚Â¤Ãƒâ€”Ã‚Â¨Ãƒâ€”Ã‹Å“Ãƒâ€”Ã¢â€žÂ¢ Ãƒâ€”Ã¢â‚¬ï¿½Ãƒâ€”Ã…Â¾Ãƒâ€”Ã¢â‚¬ËœÃƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã‹Å“Ãƒâ€”Ã¢â‚¬â€�Ãƒâ€”Ã¢â€žÂ¢Ãƒâ€”Ã¯Â¿Â½:" typist_content="Ãƒâ€”Ã‚Â¤Ãƒâ€”Ã‚Â¨Ãƒâ€”Ã‹Å“Ãƒâ€”Ã¢â€žÂ¢ Ãƒâ€”Ã¢â‚¬ï¿½Ãƒâ€”Ã…Â¾Ãƒâ€”Ã¢â‚¬ËœÃƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã‹Å“Ãƒâ€”Ã¢â‚¬â€�Ãƒâ€”Ã¢â€žÂ¢Ãƒâ€”Ã¯Â¿Â½:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TypeOfIDDoc_01" ocr_content="Ãƒâ€”Ã‚Âª&#34;Ãƒâ€”Ã¢â‚¬â€œ" typist_content="Ãƒâ€”Ã‚Âª&#34;Ãƒâ€”Ã¢â‚¬â€œ" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelMevutach1" ocr_content="Ãƒâ€”Ã…Â¾Ãƒâ€”Ã¢â‚¬ËœÃƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã‹Å“Ãƒâ€”Ã¢â‚¬â€� 1:" typist_content="Ãƒâ€”Ã…Â¾Ãƒâ€”Ã¢â‚¬ËœÃƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã‹Å“Ãƒâ€”Ã¢â‚¬â€� 1:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelGroup" ocr_content="Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬â„¢ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…Â¡ / Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â§Ãƒâ€”Ã‹Å“" typist_content="Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬â„¢ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…Â¡ / Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â§Ãƒâ€”Ã‹Å“" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelSubLottNo" ocr_content="Ãƒâ€”Ã‚ÂªÃƒâ€”Ã‚Âª Ãƒâ€”Ã¢â‚¬â€�Ãƒâ€”Ã…â€œÃƒâ€”Ã‚Â§Ãƒâ€”Ã¢â‚¬ï¿½:" typist_content="Ãƒâ€”Ã‚ÂªÃƒâ€”Ã‚Âª Ãƒâ€”Ã¢â‚¬â€�Ãƒâ€”Ã…â€œÃƒâ€”Ã‚Â§Ãƒâ€”Ã¢â‚¬ï¿½:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelFormName" ocr_content="Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬â„¢ Ãƒâ€”Ã‚Â¢Ãƒâ€”Ã…Â¾Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬Å“:" typist_content="Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬â„¢ Ãƒâ€”Ã‚Â¢Ãƒâ€”Ã…Â¾Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬Å“:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelTypeOfID2" ocr_content="Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬â„¢ Ãƒâ€”Ã‚ÂªÃƒâ€”Ã‚Â¢Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬Å“Ãƒâ€”Ã¢â‚¬ï¿½:" typist_content="Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬â„¢ Ãƒâ€”Ã‚ÂªÃƒâ€”Ã‚Â¢Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬Å“Ãƒâ€”Ã¢â‚¬ï¿½:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelGroupAddressMivne1" ocr_content="Ãƒâ€”Ã‚Â¤Ãƒâ€”Ã‚Â¨Ãƒâ€”Ã‹Å“Ãƒâ€”Ã¢â€žÂ¢ Ãƒâ€”Ã¢â‚¬ï¿½Ãƒâ€”Ã‚Â Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â¡:" typist_content="Ãƒâ€”Ã‚Â¤Ãƒâ€”Ã‚Â¨Ãƒâ€”Ã‹Å“Ãƒâ€”Ã¢â€žÂ¢ Ãƒâ€”Ã¢â‚¬ï¿½Ãƒâ€”Ã‚Â Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â¡:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TemplateName" ocr_content="0043" typist_content="0043" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="FormName" ocr_content="Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" org_ocr="Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" typist_content="Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="NameMivutach_01"></rfield>
+    <rfield field_name="NameMivutach_02"></rfield>
+    <rfield field_name="GoshNo" ocr_content="38074" org_ocr="38074" typist_content="38074" left="1044" top="1201" right="1152" bottom="1233" conf="90" fa_fv="-1"></rfield>
+    <rfield field_name="HelkaNo" ocr_content="18" org_ocr="18" typist_content="18" left="648" top="1202" right="690" bottom="1233" conf="89" fa_fv="-1"></rfield>
+    <rfield field_name="SubHelkaNo" ocr_content="18" org_ocr="18" typist_content="18" left="648" top="1202" right="690" bottom="1233" conf="104" fa_fv="-1"></rfield>
+    <rfield field_name="Size" fa_fv="-1"></rfield>
+    <rfield field_name="ALL_ID_ONE_LINE" ocr_content="520000118!302781455!332576420!" org_ocr="520000118!302781455!332576420!" typist_content="520000118!302781455!332576420!" left="1020" top="2345" right="1215" bottom="2377" conf="70"></rfield>
+    <rfield field_name="NameMivutach" array_index="1" fa_fv="-1"></rfield>
+    <rfield field_name="NameMivutach" array_index="2" fa_fv="-1"></rfield>
+    <rfield field_name="TypeOfBakasha0043ShtarMashkanta" fa_fv="-1"></rfield>
+    <rfield field_name="TypeOfBakasha0043Ishur" ocr_content="89" org_ocr="89" typist_content="89" left="1166" top="1198" right="1618" bottom="1235" conf="0" fa_fv="-1"></rfield>
+    <rfield field_name="TypeOfBakasha0043Pinkas" fa_fv="-1"></rfield>
+    <rfield field_name="Barcode0043" fa_fv="-1"></rfield>
+    <rfield field_name="DepartmentNo" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByMakat" fa_fv="-1"></rfield>
+    <rfield field_name="NoDepartmentByMakat" fa_fv="-1"></rfield>
+    <rfield field_name="TitelDocByMakat" fa_fv="-1"></rfield>
+    <rfield field_name="IfIsMeil" fa_fv="-1"></rfield>
+    <rfield field_name="SumDoubleType" fa_fv="-1"></rfield>
+    <rfield field_name="SkipPage" fa_fv="-1"></rfield>
+  </rpage>
+  <rpage page="2" form_name="0043" setup_page_no="1" template_name="Any0043" state="recognized" ftwt_cand="0" org_tmpl="Default" orig_file_name="D:\poalim_import\03-Low\004-ShortTerm\17\Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¢â‚¬ï¿½.pdf" orig_page_number="2" confclass="0" imgh="3506" imgw="2479" fsaofrm="_Default" fsaorgpn="1" fsaotmpln="Default" fsaorgst="recognized">
+    <rfield field_name="NoDepartmentByName" ocr_content="1" typist_content="1" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByName" ocr_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" typist_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByNameAfterOCR" ocr_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" typist_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByNameVerify" ocr_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" typist_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByMakatVerify" ocr_content="0043" typist_content="0043" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByMakatAfterOCR" ocr_content="0043" typist_content="0043" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypePerMesmach" ocr_content="0043" typist_content="0043" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="ID" ocr_content="332576420" org_ocr="332576420" typist_content="332576420" state="validated" scrptt="1" array_index="1" left="461" top="36" right="643" bottom="65" fa_fv="-1"></rfield>
+    <rfield field_name="ID" ocr_content="302781455" org_ocr="302781455" typist_content="302781455" state="validated" scrptt="1" array_index="2" left="459" top="1175" right="662" bottom="1208" fa_fv="-1"></rfield>
+    <rfield field_name="ID_01" ocr_content="332576420" org_ocr="332576420" typist_content="332576420" state="validated" scrptt="1" left="461" top="36" right="643" bottom="65" fa_fv="-1"></rfield>
+    <rfield field_name="ID_02" ocr_content="302781455" org_ocr="302781455" typist_content="302781455" state="validated" scrptt="1" left="459" top="1175" right="662" bottom="1208" fa_fv="-1"></rfield>
+    <rfield field_name="Size" ocr_content="42.60" org_ocr="42,60" typist_content="42.60" state="validated" left="1774" top="1922" right="1868" bottom="1953" conf="94" fa_fv="-1"></rfield>
+    <rfield field_name="TitelGoshNo" ocr_content="Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡ Ãƒâ€”Ã¢â‚¬â„¢Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã‚Â©:" typist_content="Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡ Ãƒâ€”Ã¢â‚¬â„¢Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã‚Â©:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelTypeOfID1" ocr_content="Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬â„¢ Ãƒâ€”Ã‚ÂªÃƒâ€”Ã‚Â¢Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬Å“Ãƒâ€”Ã¢â‚¬ï¿½:" typist_content="Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬â„¢ Ãƒâ€”Ã‚ÂªÃƒâ€”Ã‚Â¢Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬Å“Ãƒâ€”Ã¢â‚¬ï¿½:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelID1" ocr_content="Ãƒâ€”Ã‚Âª&#34;Ãƒâ€”Ã¢â‚¬â€œ:" typist_content="Ãƒâ€”Ã‚Âª&#34;Ãƒâ€”Ã¢â‚¬â€œ:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelMevutach2" ocr_content="Ãƒâ€”Ã…Â¾Ãƒâ€”Ã¢â‚¬ËœÃƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã‹Å“Ãƒâ€”Ã¢â‚¬â€� 2:" typist_content="Ãƒâ€”Ã…Â¾Ãƒâ€”Ã¢â‚¬ËœÃƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã‹Å“Ãƒâ€”Ã¢â‚¬â€� 2:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelID2" ocr_content="Ãƒâ€”Ã‚Âª&#34;Ãƒâ€”Ã¢â‚¬â€œ:" typist_content="Ãƒâ€”Ã‚Âª&#34;Ãƒâ€”Ã¢â‚¬â€œ:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TypeOfIDDoc_02" ocr_content="Ãƒâ€”Ã‚Âª&#34;Ãƒâ€”Ã¢â‚¬â€œ" typist_content="Ãƒâ€”Ã‚Âª&#34;Ãƒâ€”Ã¢â‚¬â€œ" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelSize" ocr_content="Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã¢â‚¬â€�:" typist_content="Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã¢â‚¬â€�:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelDocTypeByName" ocr_content="Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¯Â¿Â½ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…Â¡:" typist_content="Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¯Â¿Â½ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…Â¡:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelCodeStreet" ocr_content="Ãƒâ€”Ã‚Â¨Ãƒâ€”Ã¢â‚¬â€�Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬Ëœ:" typist_content="Ãƒâ€”Ã‚Â¨Ãƒâ€”Ã¢â‚¬â€�Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬Ëœ:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelFullName2" ocr_content="Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¯Â¿Â½ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…â€œÃƒâ€”Ã¯Â¿Â½:" typist_content="Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¯Â¿Â½ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…â€œÃƒâ€”Ã¯Â¿Â½:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelDate" ocr_content="Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½Ãƒâ€”Ã‚Â¨Ãƒâ€”Ã¢â€žÂ¢Ãƒâ€”Ã…Â¡:" typist_content="Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½Ãƒâ€”Ã‚Â¨Ãƒâ€”Ã¢â€žÂ¢Ãƒâ€”Ã…Â¡:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelLottNo" ocr_content="Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡ Ãƒâ€”Ã¢â‚¬â€�Ãƒâ€”Ã…â€œÃƒâ€”Ã‚Â§Ãƒâ€”Ã¢â‚¬ï¿½:" typist_content="Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡ Ãƒâ€”Ã¢â‚¬â€�Ãƒâ€”Ã…â€œÃƒâ€”Ã‚Â§Ãƒâ€”Ã¢â‚¬ï¿½:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelFullName1" ocr_content="Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¯Â¿Â½ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…â€œÃƒâ€”Ã¯Â¿Â½:" typist_content="Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¯Â¿Â½ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…â€œÃƒâ€”Ã¯Â¿Â½:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelNumOfPolisa" ocr_content="Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã‚Â¤Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã‚Â¤Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã…â€œÃƒâ€”Ã¢â€žÂ¢Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬ï¿½:" typist_content="Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã‚Â¤Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã‚Â¤Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã…â€œÃƒâ€”Ã¢â€žÂ¢Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬ï¿½:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelGroupDetailsTashlum" ocr_content="Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã¢â‚¬ï¿½Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã¢â€žÂ¢Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â€žÂ¢Ãƒâ€”Ã¢â€žÂ¢Ãƒâ€”Ã¯Â¿Â½ Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‚Â Ãƒâ€”Ã‚Â¨Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬Â¢:" typist_content="Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã¢â‚¬ï¿½Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã¢â€žÂ¢Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â€žÂ¢Ãƒâ€”Ã¢â€žÂ¢Ãƒâ€”Ã¯Â¿Â½ Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‚Â Ãƒâ€”Ã‚Â¨Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬Â¢:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelZIP" ocr_content="Ãƒâ€”Ã…Â¾Ãƒâ€”Ã¢â€žÂ¢Ãƒâ€”Ã‚Â§Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬Å“:" typist_content="Ãƒâ€”Ã…Â¾Ãƒâ€”Ã¢â€žÂ¢Ãƒâ€”Ã‚Â§Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬Å“:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelGroupMevutach" ocr_content="Ãƒâ€”Ã‚Â¤Ãƒâ€”Ã‚Â¨Ãƒâ€”Ã‹Å“Ãƒâ€”Ã¢â€žÂ¢ Ãƒâ€”Ã¢â‚¬ï¿½Ãƒâ€”Ã…Â¾Ãƒâ€”Ã¢â‚¬ËœÃƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã‹Å“Ãƒâ€”Ã¢â‚¬â€�Ãƒâ€”Ã¢â€žÂ¢Ãƒâ€”Ã¯Â¿Â½:" typist_content="Ãƒâ€”Ã‚Â¤Ãƒâ€”Ã‚Â¨Ãƒâ€”Ã‹Å“Ãƒâ€”Ã¢â€žÂ¢ Ãƒâ€”Ã¢â‚¬ï¿½Ãƒâ€”Ã…Â¾Ãƒâ€”Ã¢â‚¬ËœÃƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã‹Å“Ãƒâ€”Ã¢â‚¬â€�Ãƒâ€”Ã¢â€žÂ¢Ãƒâ€”Ã¯Â¿Â½:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TypeOfIDDoc_01" ocr_content="Ãƒâ€”Ã‚Âª&#34;Ãƒâ€”Ã¢â‚¬â€œ" typist_content="Ãƒâ€”Ã‚Âª&#34;Ãƒâ€”Ã¢â‚¬â€œ" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelMevutach1" ocr_content="Ãƒâ€”Ã…Â¾Ãƒâ€”Ã¢â‚¬ËœÃƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã‹Å“Ãƒâ€”Ã¢â‚¬â€� 1:" typist_content="Ãƒâ€”Ã…Â¾Ãƒâ€”Ã¢â‚¬ËœÃƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã‹Å“Ãƒâ€”Ã¢â‚¬â€� 1:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelGroup" ocr_content="Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬â„¢ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…Â¡ / Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â§Ãƒâ€”Ã‹Å“" typist_content="Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬â„¢ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…Â¡ / Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â§Ãƒâ€”Ã‹Å“" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelSubLottNo" ocr_content="Ãƒâ€”Ã‚ÂªÃƒâ€”Ã‚Âª Ãƒâ€”Ã¢â‚¬â€�Ãƒâ€”Ã…â€œÃƒâ€”Ã‚Â§Ãƒâ€”Ã¢â‚¬ï¿½:" typist_content="Ãƒâ€”Ã‚ÂªÃƒâ€”Ã‚Âª Ãƒâ€”Ã¢â‚¬â€�Ãƒâ€”Ã…â€œÃƒâ€”Ã‚Â§Ãƒâ€”Ã¢â‚¬ï¿½:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelFormName" ocr_content="Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬â„¢ Ãƒâ€”Ã‚Â¢Ãƒâ€”Ã…Â¾Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬Å“:" typist_content="Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬â„¢ Ãƒâ€”Ã‚Â¢Ãƒâ€”Ã…Â¾Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬Å“:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelTypeOfID2" ocr_content="Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬â„¢ Ãƒâ€”Ã‚ÂªÃƒâ€”Ã‚Â¢Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬Å“Ãƒâ€”Ã¢â‚¬ï¿½:" typist_content="Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬â„¢ Ãƒâ€”Ã‚ÂªÃƒâ€”Ã‚Â¢Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬Å“Ãƒâ€”Ã¢â‚¬ï¿½:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelGroupAddressMivne1" ocr_content="Ãƒâ€”Ã‚Â¤Ãƒâ€”Ã‚Â¨Ãƒâ€”Ã‹Å“Ãƒâ€”Ã¢â€žÂ¢ Ãƒâ€”Ã¢â‚¬ï¿½Ãƒâ€”Ã‚Â Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â¡:" typist_content="Ãƒâ€”Ã‚Â¤Ãƒâ€”Ã‚Â¨Ãƒâ€”Ã‹Å“Ãƒâ€”Ã¢â€žÂ¢ Ãƒâ€”Ã¢â‚¬ï¿½Ãƒâ€”Ã‚Â Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â¡:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TemplateName" ocr_content="0043" typist_content="0043" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="FormName" ocr_content="Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" org_ocr="Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" typist_content="Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="Date"></rfield>
+    <rfield field_name="NameMivutach_01"></rfield>
+    <rfield field_name="NameMivutach_02"></rfield>
+    <rfield field_name="GoshNo"></rfield>
+    <rfield field_name="HelkaNo"></rfield>
+    <rfield field_name="SubHelkaNo" fa_fv="-1"></rfield>
+    <rfield field_name="ALL_ID_ONE_LINE" ocr_content="332576420!302781455!" org_ocr="332576420!302781455!" typist_content="332576420!302781455!" left="461" top="36" right="643" bottom="65" conf="70"></rfield>
+    <rfield field_name="NameMivutach" array_index="1" fa_fv="-1"></rfield>
+    <rfield field_name="NameMivutach" array_index="2" fa_fv="-1"></rfield>
+    <rfield field_name="TypeOfBakasha0043ShtarMashkanta" ocr_content="64" org_ocr="64" typist_content="64" left="874" top="359" right="1704" bottom="408" fa_fv="-1"></rfield>
+    <rfield field_name="TypeOfBakasha0043Ishur" fa_fv="-1"></rfield>
+    <rfield field_name="TypeOfBakasha0043Pinkas" fa_fv="-1"></rfield>
+    <rfield field_name="Barcode0043" ocr_content="MK00071" org_ocr="MK00071" typist_content="MK00071" direction="1" barcode_type="Code128" left="74" top="1150" right="149" bottom="1472" conf="0" fa_fv="-1"></rfield>
+    <rfield field_name="DepartmentNo" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByMakat" fa_fv="-1"></rfield>
+    <rfield field_name="NoDepartmentByMakat" fa_fv="-1"></rfield>
+    <rfield field_name="TitelDocByMakat" fa_fv="-1"></rfield>
+    <rfield field_name="IfIsMeil" fa_fv="-1"></rfield>
+    <rfield field_name="SumDoubleType" fa_fv="-1"></rfield>
+    <rfield field_name="SkipPage" fa_fv="-1"></rfield>
+  </rpage>
+  <rpage page="3" form_name="0999" setup_page_no="1" template_name="Any0999" state="recognized" ftwt_cand="0" org_tmpl="Default" orig_file_name="D:\poalim_import\03-Low\004-ShortTerm\17\Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¢â‚¬ï¿½.pdf" orig_page_number="3" confclass="0" imgh="3506" imgw="2479" fsaofrm="_Default" fsaorgpn="1" fsaotmpln="Default" fsaorgst="recognized" fsascrpn="1" fsascrtmpln="Any0999" fsascrfrm="0999">
+    <rfield field_name="FormName" ocr_content="Ãƒâ€”Ã‚Â¦Ãƒâ€”Ã‚Â¨Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã‚Â¤Ãƒâ€”Ã¢â‚¬ï¿½" org_ocr="Ãƒâ€”Ã‚Â¦Ãƒâ€”Ã‚Â¨Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã‚Â¤Ãƒâ€”Ã¢â‚¬ï¿½" typist_content="Ãƒâ€”Ã‚Â¦Ãƒâ€”Ã‚Â¨Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã‚Â¤Ãƒâ€”Ã¢â‚¬ï¿½" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelFormName" ocr_content="Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬â„¢ Ãƒâ€”Ã‚Â¢Ãƒâ€”Ã…Â¾Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬Å“:" typist_content="Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬â„¢ Ãƒâ€”Ã‚Â¢Ãƒâ€”Ã…Â¾Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬Å“:" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="TitelDocTypeByName" ocr_content="Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¯Â¿Â½ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…Â¡:" typist_content="Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¯Â¿Â½ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…Â¡:" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="TitelGroup" ocr_content="Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬â„¢ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…Â¡ / Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â§Ãƒâ€”Ã‹Å“" typist_content="Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬â„¢ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…Â¡ / Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â§Ãƒâ€”Ã‹Å“" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="TemplateName" ocr_content="0999" typist_content="0999" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="IsSalary" fa_fv="-1"></rfield>
+    <rfield field_name="TypeOfBakasha08" fa_fv="-1"></rfield>
+    <rfield field_name="DepartmentNo" typist_content="1" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByName" ocr_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" typist_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="NoDepartmentByName" ocr_content="1" typist_content="1" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByMakat" fa_fv="-1"></rfield>
+    <rfield field_name="NoDepartmentByMakat" fa_fv="-1"></rfield>
+    <rfield field_name="TitelDocByMakat" typist_content="Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â§Ãƒâ€”Ã‹Å“ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…Â¡:" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByMakatAfterOCR" ocr_content="0043" typist_content="0043" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByNameAfterOCR" ocr_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" typist_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByMakatVerify" ocr_content="0043" typist_content="0043" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByNameVerify" ocr_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" typist_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypePerMesmach" ocr_content="0043" typist_content="0043" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="IfIsMeil" fa_fv="-1"></rfield>
+    <rfield field_name="SumDoubleType" fa_fv="-1"></rfield>
+    <rfield field_name="SkipPage" typist_content="0" fa_fv="-1"></rfield>
+  </rpage>
+  <rpage page="4" form_name="0999" setup_page_no="1" template_name="Any0999" state="recognized" ftwt_cand="0" org_tmpl="Default" orig_file_name="D:\poalim_import\03-Low\004-ShortTerm\17\Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¢â‚¬ï¿½.pdf" orig_page_number="4" confclass="0" imgh="3506" imgw="2479" fsaofrm="_Default" fsaorgpn="1" fsaotmpln="Default" fsaorgst="recognized" fsascrpn="1" fsascrtmpln="Any0999" fsascrfrm="0999">
+    <rfield field_name="FormName" ocr_content="Ãƒâ€”Ã‚Â¦Ãƒâ€”Ã‚Â¨Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã‚Â¤Ãƒâ€”Ã¢â‚¬ï¿½" org_ocr="Ãƒâ€”Ã‚Â¦Ãƒâ€”Ã‚Â¨Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã‚Â¤Ãƒâ€”Ã¢â‚¬ï¿½" typist_content="Ãƒâ€”Ã‚Â¦Ãƒâ€”Ã‚Â¨Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã‚Â¤Ãƒâ€”Ã¢â‚¬ï¿½" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelFormName" ocr_content="Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬â„¢ Ãƒâ€”Ã‚Â¢Ãƒâ€”Ã…Â¾Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬Å“:" typist_content="Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬â„¢ Ãƒâ€”Ã‚Â¢Ãƒâ€”Ã…Â¾Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬Å“:" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="TitelDocTypeByName" ocr_content="Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¯Â¿Â½ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…Â¡:" typist_content="Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¯Â¿Â½ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…Â¡:" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="TitelGroup" ocr_content="Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬â„¢ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…Â¡ / Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â§Ãƒâ€”Ã‹Å“" typist_content="Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬â„¢ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…Â¡ / Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â§Ãƒâ€”Ã‹Å“" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="TemplateName" ocr_content="0999" typist_content="0999" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="IsSalary" fa_fv="-1"></rfield>
+    <rfield field_name="TypeOfBakasha08" fa_fv="-1"></rfield>
+    <rfield field_name="DepartmentNo" typist_content="1" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByName" ocr_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" typist_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="NoDepartmentByName" ocr_content="1" typist_content="1" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByMakat" fa_fv="-1"></rfield>
+    <rfield field_name="NoDepartmentByMakat" fa_fv="-1"></rfield>
+    <rfield field_name="TitelDocByMakat" typist_content="Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â§Ãƒâ€”Ã‹Å“ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…Â¡:" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByMakatAfterOCR" ocr_content="0043" typist_content="0043" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByNameAfterOCR" ocr_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" typist_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByMakatVerify" ocr_content="0043" typist_content="0043" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByNameVerify" ocr_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" typist_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypePerMesmach" ocr_content="0043" typist_content="0043" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="IfIsMeil" fa_fv="-1"></rfield>
+    <rfield field_name="SumDoubleType" fa_fv="-1"></rfield>
+    <rfield field_name="SkipPage" typist_content="0" fa_fv="-1"></rfield>
+  </rpage>
+  <rpage page="5" form_name="0999" setup_page_no="1" template_name="Any0999" state="recognized" ftwt_cand="0" match_type="8" match_conf="41" nn_cat1="0105" nn_conf1="50" nn_cat2="0800" nn_conf2="14" nn_cat3="0700" nn_conf3="2" nn_cat4="0204" nn_conf4="1" nn_cat5="0106" nn_conf5="1" org_tmpl="Any0105" orig_file_name="D:\poalim_import\03-Low\004-ShortTerm\17\Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¢â‚¬ï¿½.pdf" orig_page_number="5" mpn="NN1" imgh="3506" imgw="2479" fsaofrm="0105" fsaorgpn="1" fsaotmpln="Any0105" fsaorgst="recognized" fsascrpn="1" fsascrtmpln="Any0999" fsascrfrm="0999">
+    <rfield field_name="FormName" ocr_content="Ãƒâ€”Ã‚Â¦Ãƒâ€”Ã‚Â¨Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã‚Â¤Ãƒâ€”Ã¢â‚¬ï¿½" org_ocr="Ãƒâ€”Ã‚Â¦Ãƒâ€”Ã‚Â¨Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã‚Â¤Ãƒâ€”Ã¢â‚¬ï¿½" typist_content="Ãƒâ€”Ã‚Â¦Ãƒâ€”Ã‚Â¨Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã‚Â¤Ãƒâ€”Ã¢â‚¬ï¿½" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelFormName" ocr_content="Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬â„¢ Ãƒâ€”Ã‚Â¢Ãƒâ€”Ã…Â¾Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬Å“:" typist_content="Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬â„¢ Ãƒâ€”Ã‚Â¢Ãƒâ€”Ã…Â¾Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬Å“:" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="TitelDocTypeByName" ocr_content="Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¯Â¿Â½ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…Â¡:" typist_content="Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¯Â¿Â½ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…Â¡:" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="TitelGroup" ocr_content="Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬â„¢ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…Â¡ / Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â§Ãƒâ€”Ã‹Å“" typist_content="Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬â„¢ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…Â¡ / Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â§Ãƒâ€”Ã‹Å“" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="TemplateName" ocr_content="0999" typist_content="0999" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="IsSalary" fa_fv="-1"></rfield>
+    <rfield field_name="TypeOfBakasha08" fa_fv="-1"></rfield>
+    <rfield field_name="DepartmentNo" typist_content="1" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByName" ocr_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" typist_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="NoDepartmentByName" ocr_content="1" typist_content="1" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByMakat" fa_fv="-1"></rfield>
+    <rfield field_name="NoDepartmentByMakat" fa_fv="-1"></rfield>
+    <rfield field_name="TitelDocByMakat" typist_content="Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â§Ãƒâ€”Ã‹Å“ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…Â¡:" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByMakatAfterOCR" ocr_content="0043" typist_content="0043" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByNameAfterOCR" ocr_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" typist_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByMakatVerify" ocr_content="0043" typist_content="0043" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByNameVerify" ocr_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" typist_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypePerMesmach" ocr_content="0043" typist_content="0043" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="IfIsMeil" fa_fv="-1"></rfield>
+    <rfield field_name="SumDoubleType" fa_fv="-1"></rfield>
+    <rfield field_name="SkipPage" typist_content="0" fa_fv="-1"></rfield>
+    <rfield field_name="AmountALL" array_index="1" fa_fv="-1"></rfield>
+  </rpage>
+  <rpage page="6" form_name="0999" setup_page_no="1" template_name="Any0999" state="recognized" ftwt_cand="0" match_type="8" match_conf="73" nn_cat1="0106" nn_conf1="75" nn_cat2="0105" nn_conf2="10" nn_cat3="0800" nn_conf3="2" nn_cat4="0104" nn_conf4="1" nn_cat5="0700" nn_conf5="1" org_tmpl="Any0106" orig_file_name="D:\poalim_import\03-Low\004-ShortTerm\17\Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¢â‚¬ï¿½.pdf" orig_page_number="6" mpn="NN1" imgh="3506" imgw="2479" fsaofrm="0106" fsaorgpn="1" fsaotmpln="Any0106" fsaorgst="recognized" fsascrpn="1" fsascrtmpln="Any0999" fsascrfrm="0999">
+    <rfield field_name="FormName" ocr_content="Ãƒâ€”Ã‚Â¦Ãƒâ€”Ã‚Â¨Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã‚Â¤Ãƒâ€”Ã¢â‚¬ï¿½" org_ocr="Ãƒâ€”Ã‚Â¦Ãƒâ€”Ã‚Â¨Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã‚Â¤Ãƒâ€”Ã¢â‚¬ï¿½" typist_content="Ãƒâ€”Ã‚Â¦Ãƒâ€”Ã‚Â¨Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã‚Â¤Ãƒâ€”Ã¢â‚¬ï¿½" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelFormName" ocr_content="Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬â„¢ Ãƒâ€”Ã‚Â¢Ãƒâ€”Ã…Â¾Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬Å“:" typist_content="Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬â„¢ Ãƒâ€”Ã‚Â¢Ãƒâ€”Ã…Â¾Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬Å“:" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="TitelDocTypeByName" ocr_content="Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¯Â¿Â½ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…Â¡:" typist_content="Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¯Â¿Â½ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…Â¡:" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="TitelGroup" ocr_content="Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬â„¢ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…Â¡ / Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â§Ãƒâ€”Ã‹Å“" typist_content="Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬â„¢ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…Â¡ / Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â§Ãƒâ€”Ã‹Å“" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="TemplateName" ocr_content="0999" typist_content="0999" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="IsSalary" fa_fv="-1"></rfield>
+    <rfield field_name="TypeOfBakasha08" fa_fv="-1"></rfield>
+    <rfield field_name="DepartmentNo" typist_content="1" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByName" ocr_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" typist_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="NoDepartmentByName" ocr_content="1" typist_content="1" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByMakat" fa_fv="-1"></rfield>
+    <rfield field_name="NoDepartmentByMakat" fa_fv="-1"></rfield>
+    <rfield field_name="TitelDocByMakat" typist_content="Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â§Ãƒâ€”Ã‹Å“ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…Â¡:" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByMakatAfterOCR" ocr_content="0043" typist_content="0043" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByNameAfterOCR" ocr_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" typist_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByMakatVerify" ocr_content="0043" typist_content="0043" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByNameVerify" ocr_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" typist_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypePerMesmach" ocr_content="0043" typist_content="0043" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="IfIsMeil" fa_fv="-1"></rfield>
+    <rfield field_name="SumDoubleType" fa_fv="-1"></rfield>
+    <rfield field_name="SkipPage" typist_content="0" fa_fv="-1"></rfield>
+  </rpage>
+  <rpage page="7" form_name="0999" setup_page_no="1" template_name="Any0999" state="recognized" ftwt_cand="0" match_type="8" match_conf="79" nn_cat1="0105" nn_conf1="76" nn_cat2="0800" nn_conf2="4" nn_cat3="0700" nn_conf3="2" org_tmpl="Any0105" orig_file_name="D:\poalim_import\03-Low\004-ShortTerm\17\Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¢â‚¬ï¿½.pdf" orig_page_number="7" mpn="NN1" imgh="3506" imgw="2479" fsaofrm="0105" fsaorgpn="1" fsaotmpln="Any0105" fsaorgst="recognized" fsascrpn="1" fsascrtmpln="Any0999" fsascrfrm="0999">
+    <rfield field_name="FormName" ocr_content="Ãƒâ€”Ã‚Â¦Ãƒâ€”Ã‚Â¨Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã‚Â¤Ãƒâ€”Ã¢â‚¬ï¿½" org_ocr="Ãƒâ€”Ã‚Â¦Ãƒâ€”Ã‚Â¨Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã‚Â¤Ãƒâ€”Ã¢â‚¬ï¿½" typist_content="Ãƒâ€”Ã‚Â¦Ãƒâ€”Ã‚Â¨Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã‚Â¤Ãƒâ€”Ã¢â‚¬ï¿½" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelFormName" ocr_content="Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬â„¢ Ãƒâ€”Ã‚Â¢Ãƒâ€”Ã…Â¾Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬Å“:" typist_content="Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬â„¢ Ãƒâ€”Ã‚Â¢Ãƒâ€”Ã…Â¾Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬Å“:" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="TitelDocTypeByName" ocr_content="Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¯Â¿Â½ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…Â¡:" typist_content="Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¯Â¿Â½ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…Â¡:" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="TitelGroup" ocr_content="Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬â„¢ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…Â¡ / Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â§Ãƒâ€”Ã‹Å“" typist_content="Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬â„¢ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…Â¡ / Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â§Ãƒâ€”Ã‹Å“" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="TemplateName" ocr_content="0999" typist_content="0999" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="IsSalary" fa_fv="-1"></rfield>
+    <rfield field_name="TypeOfBakasha08" fa_fv="-1"></rfield>
+    <rfield field_name="DepartmentNo" typist_content="1" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByName" ocr_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" typist_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="NoDepartmentByName" ocr_content="1" typist_content="1" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByMakat" fa_fv="-1"></rfield>
+    <rfield field_name="NoDepartmentByMakat" fa_fv="-1"></rfield>
+    <rfield field_name="TitelDocByMakat" typist_content="Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â§Ãƒâ€”Ã‹Å“ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…Â¡:" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByMakatAfterOCR" ocr_content="0043" typist_content="0043" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByNameAfterOCR" ocr_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" typist_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByMakatVerify" ocr_content="0043" typist_content="0043" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByNameVerify" ocr_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" typist_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypePerMesmach" ocr_content="0043" typist_content="0043" state="validated" fa_fv="-1"></rfield>
+    <rfield field_name="IfIsMeil" fa_fv="-1"></rfield>
+    <rfield field_name="SumDoubleType" fa_fv="-1"></rfield>
+    <rfield field_name="SkipPage" typist_content="0" fa_fv="-1"></rfield>
+  </rpage>
+  <rpage page="8" form_name="0043" setup_page_no="1" template_name="Any0043" state="recognized" ftwt_cand="0" org_tmpl="Default" orig_file_name="D:\poalim_import\03-Low\004-ShortTerm\17\Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¢â‚¬ï¿½.pdf" orig_page_number="8" confclass="0" imgh="3506" imgw="2479" fsaofrm="_Default" fsaorgpn="1" fsaotmpln="Default" fsaorgst="recognized">
+    <rfield field_name="NoDepartmentByName" ocr_content="1" typist_content="1" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByName" ocr_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" typist_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByNameAfterOCR" ocr_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" typist_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByNameVerify" ocr_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" typist_content="0043 # Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByMakatVerify" ocr_content="0043" typist_content="0043" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByMakatAfterOCR" ocr_content="0043" typist_content="0043" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypePerMesmach" ocr_content="0043" typist_content="0043" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelGoshNo" ocr_content="Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡ Ãƒâ€”Ã¢â‚¬â„¢Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã‚Â©:" typist_content="Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡ Ãƒâ€”Ã¢â‚¬â„¢Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã‚Â©:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelTypeOfID1" ocr_content="Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬â„¢ Ãƒâ€”Ã‚ÂªÃƒâ€”Ã‚Â¢Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬Å“Ãƒâ€”Ã¢â‚¬ï¿½:" typist_content="Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬â„¢ Ãƒâ€”Ã‚ÂªÃƒâ€”Ã‚Â¢Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬Å“Ãƒâ€”Ã¢â‚¬ï¿½:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelID1" ocr_content="Ãƒâ€”Ã‚Âª&#34;Ãƒâ€”Ã¢â‚¬â€œ:" typist_content="Ãƒâ€”Ã‚Âª&#34;Ãƒâ€”Ã¢â‚¬â€œ:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelMevutach2" ocr_content="Ãƒâ€”Ã…Â¾Ãƒâ€”Ã¢â‚¬ËœÃƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã‹Å“Ãƒâ€”Ã¢â‚¬â€� 2:" typist_content="Ãƒâ€”Ã…Â¾Ãƒâ€”Ã¢â‚¬ËœÃƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã‹Å“Ãƒâ€”Ã¢â‚¬â€� 2:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelID2" ocr_content="Ãƒâ€”Ã‚Âª&#34;Ãƒâ€”Ã¢â‚¬â€œ:" typist_content="Ãƒâ€”Ã‚Âª&#34;Ãƒâ€”Ã¢â‚¬â€œ:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TypeOfIDDoc_02" ocr_content="Ãƒâ€”Ã‚Âª&#34;Ãƒâ€”Ã¢â‚¬â€œ" typist_content="Ãƒâ€”Ã‚Âª&#34;Ãƒâ€”Ã¢â‚¬â€œ" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelSize" ocr_content="Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã¢â‚¬â€�:" typist_content="Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã¢â‚¬â€�:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelDocTypeByName" ocr_content="Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¯Â¿Â½ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…Â¡:" typist_content="Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¯Â¿Â½ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…Â¡:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelCodeStreet" ocr_content="Ãƒâ€”Ã‚Â¨Ãƒâ€”Ã¢â‚¬â€�Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬Ëœ:" typist_content="Ãƒâ€”Ã‚Â¨Ãƒâ€”Ã¢â‚¬â€�Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬Ëœ:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelFullName2" ocr_content="Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¯Â¿Â½ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…â€œÃƒâ€”Ã¯Â¿Â½:" typist_content="Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¯Â¿Â½ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…â€œÃƒâ€”Ã¯Â¿Â½:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelDate" ocr_content="Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½Ãƒâ€”Ã‚Â¨Ãƒâ€”Ã¢â€žÂ¢Ãƒâ€”Ã…Â¡:" typist_content="Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½Ãƒâ€”Ã‚Â¨Ãƒâ€”Ã¢â€žÂ¢Ãƒâ€”Ã…Â¡:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelLottNo" ocr_content="Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡ Ãƒâ€”Ã¢â‚¬â€�Ãƒâ€”Ã…â€œÃƒâ€”Ã‚Â§Ãƒâ€”Ã¢â‚¬ï¿½:" typist_content="Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡ Ãƒâ€”Ã¢â‚¬â€�Ãƒâ€”Ã…â€œÃƒâ€”Ã‚Â§Ãƒâ€”Ã¢â‚¬ï¿½:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelFullName1" ocr_content="Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¯Â¿Â½ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…â€œÃƒâ€”Ã¯Â¿Â½:" typist_content="Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¯Â¿Â½ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…â€œÃƒâ€”Ã¯Â¿Â½:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelNumOfPolisa" ocr_content="Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã‚Â¤Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã‚Â¤Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã…â€œÃƒâ€”Ã¢â€žÂ¢Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬ï¿½:" typist_content="Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã‚Â¤Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã‚Â¤Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã…â€œÃƒâ€”Ã¢â€žÂ¢Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬ï¿½:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelGroupDetailsTashlum" ocr_content="Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã¢â‚¬ï¿½Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã¢â€žÂ¢Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â€žÂ¢Ãƒâ€”Ã¢â€žÂ¢Ãƒâ€”Ã¯Â¿Â½ Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‚Â Ãƒâ€”Ã‚Â¨Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬Â¢:" typist_content="Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã¢â‚¬ï¿½Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã¢â€žÂ¢Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â€žÂ¢Ãƒâ€”Ã¢â€žÂ¢Ãƒâ€”Ã¯Â¿Â½ Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‚Â Ãƒâ€”Ã‚Â¨Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬Â¢:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelZIP" ocr_content="Ãƒâ€”Ã…Â¾Ãƒâ€”Ã¢â€žÂ¢Ãƒâ€”Ã‚Â§Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬Å“:" typist_content="Ãƒâ€”Ã…Â¾Ãƒâ€”Ã¢â€žÂ¢Ãƒâ€”Ã‚Â§Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬Å“:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelGroupMevutach" ocr_content="Ãƒâ€”Ã‚Â¤Ãƒâ€”Ã‚Â¨Ãƒâ€”Ã‹Å“Ãƒâ€”Ã¢â€žÂ¢ Ãƒâ€”Ã¢â‚¬ï¿½Ãƒâ€”Ã…Â¾Ãƒâ€”Ã¢â‚¬ËœÃƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã‹Å“Ãƒâ€”Ã¢â‚¬â€�Ãƒâ€”Ã¢â€žÂ¢Ãƒâ€”Ã¯Â¿Â½:" typist_content="Ãƒâ€”Ã‚Â¤Ãƒâ€”Ã‚Â¨Ãƒâ€”Ã‹Å“Ãƒâ€”Ã¢â€žÂ¢ Ãƒâ€”Ã¢â‚¬ï¿½Ãƒâ€”Ã…Â¾Ãƒâ€”Ã¢â‚¬ËœÃƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã‹Å“Ãƒâ€”Ã¢â‚¬â€�Ãƒâ€”Ã¢â€žÂ¢Ãƒâ€”Ã¯Â¿Â½:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TypeOfIDDoc_01" ocr_content="Ãƒâ€”Ã‚Âª&#34;Ãƒâ€”Ã¢â‚¬â€œ" typist_content="Ãƒâ€”Ã‚Âª&#34;Ãƒâ€”Ã¢â‚¬â€œ" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelMevutach1" ocr_content="Ãƒâ€”Ã…Â¾Ãƒâ€”Ã¢â‚¬ËœÃƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã‹Å“Ãƒâ€”Ã¢â‚¬â€� 1:" typist_content="Ãƒâ€”Ã…Â¾Ãƒâ€”Ã¢â‚¬ËœÃƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã‹Å“Ãƒâ€”Ã¢â‚¬â€� 1:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelGroup" ocr_content="Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬â„¢ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…Â¡ / Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â§Ãƒâ€”Ã‹Å“" typist_content="Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬â„¢ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã…Â¾Ãƒâ€”Ã…Â¡ / Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â§Ãƒâ€”Ã‹Å“" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelSubLottNo" ocr_content="Ãƒâ€”Ã‚ÂªÃƒâ€”Ã‚Âª Ãƒâ€”Ã¢â‚¬â€�Ãƒâ€”Ã…â€œÃƒâ€”Ã‚Â§Ãƒâ€”Ã¢â‚¬ï¿½:" typist_content="Ãƒâ€”Ã‚ÂªÃƒâ€”Ã‚Âª Ãƒâ€”Ã¢â‚¬â€�Ãƒâ€”Ã…â€œÃƒâ€”Ã‚Â§Ãƒâ€”Ã¢â‚¬ï¿½:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelFormName" ocr_content="Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬â„¢ Ãƒâ€”Ã‚Â¢Ãƒâ€”Ã…Â¾Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬Å“:" typist_content="Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬â„¢ Ãƒâ€”Ã‚Â¢Ãƒâ€”Ã…Â¾Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬Å“:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelTypeOfID2" ocr_content="Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬â„¢ Ãƒâ€”Ã‚ÂªÃƒâ€”Ã‚Â¢Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬Å“Ãƒâ€”Ã¢â‚¬ï¿½:" typist_content="Ãƒâ€”Ã‚Â¡Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬â„¢ Ãƒâ€”Ã‚ÂªÃƒâ€”Ã‚Â¢Ãƒâ€”Ã¢â‚¬Â¢Ãƒâ€”Ã¢â‚¬Å“Ãƒâ€”Ã¢â‚¬ï¿½:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TitelGroupAddressMivne1" ocr_content="Ãƒâ€”Ã‚Â¤Ãƒâ€”Ã‚Â¨Ãƒâ€”Ã‹Å“Ãƒâ€”Ã¢â€žÂ¢ Ãƒâ€”Ã¢â‚¬ï¿½Ãƒâ€”Ã‚Â Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â¡:" typist_content="Ãƒâ€”Ã‚Â¤Ãƒâ€”Ã‚Â¨Ãƒâ€”Ã‹Å“Ãƒâ€”Ã¢â€žÂ¢ Ãƒâ€”Ã¢â‚¬ï¿½Ãƒâ€”Ã‚Â Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â¡:" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="TemplateName" ocr_content="0043" typist_content="0043" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="FormName" ocr_content="Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" org_ocr="Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" typist_content="Ãƒâ€”Ã‚Â©Ãƒâ€”Ã‹Å“Ãƒâ€”Ã‚Â¨ Ãƒâ€”Ã…Â¾Ãƒâ€”Ã‚Â©Ãƒâ€”Ã¢â‚¬ÂºÃƒâ€”Ã‚Â Ãƒâ€”Ã‚ÂªÃƒâ€”Ã¯Â¿Â½" state="validated" scrptt="1" fa_fv="-1"></rfield>
+    <rfield field_name="Date"></rfield>
+    <rfield field_name="ID_01"></rfield>
+    <rfield field_name="NameMivutach_01"></rfield>
+    <rfield field_name="NameMivutach_02" fa_fv="-1"></rfield>
+    <rfield field_name="GoshNo"></rfield>
+    <rfield field_name="HelkaNo"></rfield>
+    <rfield field_name="SubHelkaNo" fa_fv="-1"></rfield>
+    <rfield field_name="Size"></rfield>
+    <rfield field_name="ID_02" fa_fv="-1"></rfield>
+    <rfield field_name="ALL_ID" array_index="1" fa_fv="-1"></rfield>
+    <rfield field_name="ALL_ID_ONE_LINE" fa_fv="-1"></rfield>
+    <rfield field_name="ID" array_index="1" fa_fv="-1"></rfield>
+    <rfield field_name="NameMivutach" array_index="1" fa_fv="-1"></rfield>
+    <rfield field_name="TypeOfBakasha0043ShtarMashkanta" fa_fv="-1"></rfield>
+    <rfield field_name="TypeOfBakasha0043Ishur" fa_fv="-1"></rfield>
+    <rfield field_name="TypeOfBakasha0043Pinkas" fa_fv="-1"></rfield>
+    <rfield field_name="DateALL" array_index="1" fa_fv="-1"></rfield>
+    <rfield field_name="Barcode0043" fa_fv="-1"></rfield>
+    <rfield field_name="DepartmentNo" fa_fv="-1"></rfield>
+    <rfield field_name="DocTypeByMakat" fa_fv="-1"></rfield>
+    <rfield field_name="NoDepartmentByMakat" fa_fv="-1"></rfield>
+    <rfield field_name="TitelDocByMakat" fa_fv="-1"></rfield>
+    <rfield field_name="IfIsMeil" fa_fv="-1"></rfield>
+    <rfield field_name="SumDoubleType" fa_fv="-1"></rfield>
+    <rfield field_name="SkipPage" fa_fv="-1"></rfield>
+  </rpage>
+  <rpginfo attach="0" atttmpl="0" oattach="0" deleted="0" end_doc="0" end_bundle="0" bundle_name="" sep="0" cbc="0" org_deleted="0" org_end_doc="0" org_sep="0" org_end_bundle="0" org_bundle_name="" page_index="0" org_page_index="-1" nf_page_index="-1" nf_name="" wasnb="0" cmc7_flgs="0" cmc7=""></rpginfo>
+  <rpginfo attach="0" atttmpl="0" oattach="0" deleted="0" end_doc="0" end_bundle="0" bundle_name="" sep="0" cbc="0" org_deleted="0" org_end_doc="0" org_sep="0" org_end_bundle="0" org_bundle_name="" page_index="1" org_page_index="-1" nf_page_index="-1" nf_name="" wasnb="0" cmc7_flgs="0" cmc7=""></rpginfo>
+  <rpginfo attach="0" atttmpl="0" oattach="0" deleted="0" end_doc="0" end_bundle="0" bundle_name="" sep="0" cbc="0" org_deleted="0" org_end_doc="0" org_sep="0" org_end_bundle="0" org_bundle_name="" page_index="2" org_page_index="-1" nf_page_index="-1" nf_name="" wasnb="0" cmc7_flgs="0" cmc7=""></rpginfo>
+  <rpginfo attach="0" atttmpl="0" oattach="0" deleted="0" end_doc="0" end_bundle="0" bundle_name="" sep="0" cbc="0" org_deleted="0" org_end_doc="0" org_sep="0" org_end_bundle="0" org_bundle_name="" page_index="3" org_page_index="-1" nf_page_index="-1" nf_name="" wasnb="0" cmc7_flgs="0" cmc7=""></rpginfo>
+  <rpginfo attach="0" atttmpl="0" oattach="0" deleted="0" end_doc="0" end_bundle="0" bundle_name="" sep="0" cbc="0" org_deleted="0" org_end_doc="0" org_sep="0" org_end_bundle="0" org_bundle_name="" page_index="4" org_page_index="-1" nf_page_index="-1" nf_name="" wasnb="0" cmc7_flgs="0" cmc7=""></rpginfo>
+  <rpginfo attach="0" atttmpl="0" oattach="0" deleted="0" end_doc="0" end_bundle="0" bundle_name="" sep="0" cbc="0" org_deleted="0" org_end_doc="0" org_sep="0" org_end_bundle="0" org_bundle_name="" page_index="5" org_page_index="-1" nf_page_index="-1" nf_name="" wasnb="0" cmc7_flgs="0" cmc7=""></rpginfo>
+  <rpginfo attach="0" atttmpl="0" oattach="0" deleted="0" end_doc="0" end_bundle="0" bundle_name="" sep="0" cbc="0" org_deleted="0" org_end_doc="0" org_sep="0" org_end_bundle="0" org_bundle_name="" page_index="6" org_page_index="-1" nf_page_index="-1" nf_name="" wasnb="0" cmc7_flgs="0" cmc7=""></rpginfo>
+  <rpginfo attach="0" atttmpl="0" oattach="0" deleted="0" end_doc="-1" end_bundle="0" bundle_name="" sep="0" cbc="0" org_deleted="0" org_end_doc="0" org_sep="0" org_end_bundle="0" org_bundle_name="" page_index="7" org_page_index="-1" nf_page_index="-1" nf_name="" wasnb="0" cmc7_flgs="0" cmc7=""></rpginfo>
+</job>

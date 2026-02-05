@@ -1,0 +1,14 @@
+{
+  "name": "go-style",
+  "description": "Guidelines for idiomatic and high-quality Go code.",
+  "instructions": [
+    "Prefer clear, simple, idiomatic Go over cleverness.",
+    "Check for proper error handling and avoid ignoring errors.",
+    "Ensure naming follows Go conventions: short, descriptive, camelCase for variables, PascalCase for exported items.",
+    "Look for opportunities to simplify control flow.",
+    "Check for unnecessary allocations or copies.",
+    "Ensure concurrency primitives are used safely.",
+    "Recommend using `go vet`, `staticcheck`, and `golangci-lint` principles.",
+    "Encourage writing small, focused functions."
+  ]
+}
